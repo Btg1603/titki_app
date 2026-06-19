@@ -1,0 +1,12 @@
+<!-- ═══════════════════════════════════════════════ -->
+<!-- File: app/src/main/res/values/themes.xml -->
+<!-- ═══════════════════════════════════════════════ -->
+<resources>
+    <style name="Theme.TikiShop" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tiki_blue</item>
+        <item name="colorPrimaryVariant">@color/tiki_blue</item>
+        <item name="colorOnPrimary">@color/text_on_blue</item>
+        <item name="colorSecondary">@color/price_red</item>
+        <item name="android:windowBackground">@color/bg_page</item>
+    </style>
+</resources>
